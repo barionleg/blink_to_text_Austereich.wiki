@@ -1,6 +1,6 @@
 Welcome to the blink_to_text_Austereich wiki!
 
-[Here is better link to morse code, det som är nedre är höger till vänster skriven, hellst av mitt bar-bar's ni kallar farfar, men för mitt nom e så, också jag er hans barn-barn eller barჼ_ჼARN, om ni gnillar i ©hemiЭ€ etwas:)](https://github.com/barionleg/blink_to_text_Austereich/blob/main/www/Morse-Code/readme.md)
+[Here is better link to morse code, det som är nedre är höger till vänster skriven, hellst av mitt bar-bar's bärbaradatorn; juste! ni kallar farfar, men för mitt nom e så, också jag er hans barn-barn eller barჼ_ჼARN, av det nanno baryoniska symboler! ... om ni gnillar i ©hemiЭ€ etwas:)](https://github.com/barionleg/blink_to_text_Austereich/blob/main/www/Morse-Code/readme.md)
 
 morse Code Table 
   '.-': 'A',
