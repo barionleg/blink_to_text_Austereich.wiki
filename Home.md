@@ -1,5 +1,7 @@
 Welcome to the blink_to_text_Austereich wiki!
 
+[Here is better link to morse code](https://github.com/barionleg/blink_to_text_Austereich/blob/main/www/Morse-Code/readme.md)
+
 morse Code Table 
   '.-': 'A',
   '-...': 'B',
