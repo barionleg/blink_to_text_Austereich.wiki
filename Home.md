@@ -14,6 +14,9 @@ https://barionleg.github.io/blink_to_text_Austereich/www/index.html
 [Here is better link to morse code, det som är nedre är höger till vänster skriven, hellst av mitt bar-bar's bärbaradatorn; juste! ni kallar farfar, men för mitt nom e så, också jag er hans barn-barn eller barჼ_ჼARN, av det nanno baryoniska symboler! ... om ni gnillar i ©hemiЭ€ etwas:)](https://github.com/barionleg/blink_to_text_Austereich/blob/main/www/Morse-Code/readme.md)
 
 morse Code Table 
+
+
+````
   '.-': 'A',
   '-...': 'B',
   '-.-.': 'C',
@@ -40,3 +43,8 @@ morse Code Table
   '-..-': 'X',
   '-.--': 'Y',
   '--..': 'Z',
+
+````
+
+
+<img width="414" height="530" alt="image" src="https://github.com/user-attachments/assets/dc58e94b-d036-45ba-94f6-7f94fdd4703f" />
