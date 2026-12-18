@@ -1,5 +1,11 @@
 [Welcome to the blink_to_text_Austereich wiki!](https://github.com/barionleg/blink_to_text_Austereich/wiki/Home/)
 
+<img width="180" height="179" alt="image" src="https://github.com/user-attachments/assets/d11ddf58-58ee-46ef-91e1-159835f5b5fc" />=- (bar)
+
+<img width="173" height="175" alt="image" src="https://github.com/user-attachments/assets/329d7801-ae01-486e-871b-8e8db7d26c95" />=. (period)
+
+
+
 https://barionleg.github.io/blink_to_text_Austereich/www/index.html
 
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/2639bf9c-f9c7-4204-a162-115a515c7a5f" />
