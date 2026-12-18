@@ -1,5 +1,9 @@
 [Welcome to the blink_to_text_Austereich wiki!](https://github.com/barionleg/blink_to_text_Austereich/wiki/Home/)
 
+Austereich = my remembaered motto = AUS_TER_E_ICH = From TERRA m'I 
+
+Idiots = my relatives, who bearing Id Ot, shortened from my Moder (mother) name Otaraschvili (Meri) ... Höh Deutch Phylologer.
+
 <img width="180" height="179" alt="image" src="https://github.com/user-attachments/assets/d11ddf58-58ee-46ef-91e1-159835f5b5fc" />=- (bar)
 
 <img width="173" height="175" alt="image" src="https://github.com/user-attachments/assets/329d7801-ae01-486e-871b-8e8db7d26c95" />=. (period)
@@ -48,3 +52,5 @@ morse Code Table
 
 
 <img width="414" height="530" alt="image" src="https://github.com/user-attachments/assets/dc58e94b-d036-45ba-94f6-7f94fdd4703f" />
+
+Iragl MEP3CKuü 
