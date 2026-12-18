@@ -1,4 +1,9 @@
-Welcome to the blink_to_text_Austereich wiki!
+[Welcome to the blink_to_text_Austereich wiki!](https://github.com/barionleg/blink_to_text_Austereich/wiki/Home/)
+
+https://barionleg.github.io/blink_to_text_Austereich/www/index.html
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/2639bf9c-f9c7-4204-a162-115a515c7a5f" />
+
 
 [Here is better link to morse code, det som är nedre är höger till vänster skriven, hellst av mitt bar-bar's bärbaradatorn; juste! ni kallar farfar, men för mitt nom e så, också jag er hans barn-barn eller barჼ_ჼARN, av det nanno baryoniska symboler! ... om ni gnillar i ©hemiЭ€ etwas:)](https://github.com/barionleg/blink_to_text_Austereich/blob/main/www/Morse-Code/readme.md)
 
